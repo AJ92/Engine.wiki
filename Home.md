@@ -1,5 +1,5 @@
+It's all about creating something out of nothing. Simple code forms slowly into a complex 3D OpenGL desktop engine.
 
-## 3D OpenGL based desktop Engine in QT
 Current version: 0.001a
 
 
