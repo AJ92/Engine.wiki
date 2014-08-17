@@ -2,7 +2,7 @@ It's all about creating something out of nothing. Simple code forms slowly into 
 
 [[images/earth_like.jpg]]
 
-Current version: 0.001a
+Current version: 0.01a
 
 
 
