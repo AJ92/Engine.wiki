@@ -1,6 +1,6 @@
 It's all about creating something out of nothing. Simple code forms slowly into a complex 3D OpenGL desktop engine.
 
-[[images/earth_like.jpg]]
+[[images/engine_preview_0_1_a.jpg]]
 
 Current version: 0.01a
 
