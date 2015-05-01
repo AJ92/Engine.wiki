@@ -11,4 +11,5 @@ Current version: 0.01a
 1. [[Targets|Targets]]
 2. [[Technical overview|Technical-Overview]]
 3. [[How to use|How-to-use]]
-4. [[About|About]]
+4. [[Development environment|Development-environment]]
+5. [[About|About]]
